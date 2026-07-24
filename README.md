@@ -3,6 +3,9 @@
 ## Overview
 This project is an interactive Sales Dashboard built in Microsoft Excel. It uses Pivot Tables, Pivot Charts, KPI Cards, and charts to analyze sales performance.
 
+## Dashboard Preview
+![Sales Dashboard](Dashboard.jpeg)
+
 ## Features
 - 📈 Monthly Sales Trend
 - 🌍 Sales by Region
