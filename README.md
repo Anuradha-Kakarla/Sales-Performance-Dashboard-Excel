@@ -21,8 +21,5 @@ This project is an interactive Sales Dashboard built in Microsoft Excel. It uses
 - Charts
 - Data Analysis
 
-## Dashboard Preview
-*(Insert the dashboard screenshot below this heading using GitHub's image upload feature.)*
-
 ## Author
-**Anuradha Kakarla**
+**Kakarla Anuradha**
